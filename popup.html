@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Servigate Website Rank Checker</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      width: 330px;
+      padding: 15px;
+      margin: 0;
+      background-color: #f9fafb;
+      color: #1f2937;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: 16px;
+      margin: 0;
+      color: #111827;
+    }
+    .subtitle {
+      font-size: 11px;
+      color: #6b7280;
+      margin-top: 2px;
+    }
+    .form-group {
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #4b5563;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 5px;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    button:disabled {
+      background-color: #93c5fd;
+      cursor: not-allowed;
+    }
+    #result {
+      margin-top: 12px;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      display: none;
+      background-color: #eff6ff;
+      border: 1px solid #bfdbfe;
+    }
+    .footer {
+      margin-top: 15px;
+      padding-top: 10px;
+      border-top: 1px solid #e5e7eb;
+      text-align: center;
+      font-size: 11px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+    .footer a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>Website Rank Checker</h2>
+    <div class="subtitle">Instant Top 100 SERP Position Finder</div>
+  </div>
+  
+  <div class="form-group">
+    <label for="domain">Target Domain (e.g. servigate.com)</label>
+    <input type="text" id="domain" placeholder="yourdomain.com">
+  </div>
+
+  <div class="form-group">
+    <label for="keyword">Search Keyword</label>
+    <input type="text" id="keyword" placeholder="e.g. custom wordpress agency">
+  </div>
+
+  <div class="form-group">
+    <label for="country">Search Region</label>
+    <select id="country">
+      <option value="google.com">Global / USA (google.com)</option>
+      <option value="google.com.pk">Pakistan (google.com.pk)</option>
+      <option value="google.co.uk">UK (google.co.uk)</option>
+      <option value="google.ca">Canada (google.ca)</option>
+      <option value="google.com.au">Australia (google.com.au)</option>
+    </select>
+  </div>
+
+  <button id="checkBtn">Check Website Rank</button>
+
+  <div id="result"></div>
+
+  <div class="footer">
+    Powered by <a href="https://servigate.com/" target="_blank">Servigate</a> &bull; 
+    <a href="https://servigate.com/seo-aeo-geo-services/" target="_blank">SEO &amp; GEO Services</a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
